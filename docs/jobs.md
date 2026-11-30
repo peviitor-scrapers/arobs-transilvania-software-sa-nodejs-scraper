@@ -10,19 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (5)
+## Current Job Listings (3)
 
-_Generated: 2026-11-29T15:04:24.252Z_
-
-### Embedded AI/ML Platform Integration Engineer
-
-- **URL:** [https://careers-arobs.icims.com/jobs/3492/embedded-ai-ml-platform-integration-engineer/job](https://careers-arobs.icims.com/jobs/3492/embedded-ai-ml-platform-integration-engineer/job)
-- **Work Mode:** on-site
-- **Location:** București
-- **Tags:** senior, it, embedded, ai
-- **Status:** scraped
+_Generated: 2026-11-30T18:23:35.926Z_
 
 ### Hardware Engineer - Embedded
 
@@ -30,14 +22,6 @@ _Generated: 2026-11-29T15:04:24.252Z_
 - **Work Mode:** on-site
 - **Location:** Timișoara
 - **Tags:** senior, it, embedded
-- **Status:** scraped
-
-### QA Manual Engineer
-
-- **URL:** [https://careers-arobs.icims.com/jobs/3433/qa-manual-engineer/job](https://careers-arobs.icims.com/jobs/3433/qa-manual-engineer/job)
-- **Work Mode:** on-site
-- **Location:** București
-- **Tags:** senior, qa
 - **Status:** scraped
 
 ### Embedded Engineer - Linux/RTOS
