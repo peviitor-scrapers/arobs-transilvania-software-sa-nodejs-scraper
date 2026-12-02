@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-11-30T18:23:35.926Z_
+_Generated: 2026-12-02T01:14:33.296Z_
 
 ### Hardware Engineer - Embedded
 
