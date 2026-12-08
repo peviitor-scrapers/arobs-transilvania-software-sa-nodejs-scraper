@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (3)
+## Current Job Listings (4)
 
-_Generated: 2026-12-07T18:29:27.444Z_
+_Generated: 2026-12-08T17:41:06.006Z_
 
 ### Hardware Engineer - Embedded
 
@@ -30,6 +30,12 @@ _Generated: 2026-12-07T18:29:27.444Z_
 - **Work Mode:** on-site
 - **Location:** București
 - **Tags:** senior, it, embedded
+- **Status:** scraped
+
+### PROGRAMATOR AJUTOR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3461671](https://mediere.anofm.ro/app/module/mediere/job/3461671)
+- **Location:** CLUJ-NAPOCA
 - **Status:** scraped
 
 ### INGINER DE SISTEM ÎN INFORMATICA
