@@ -14,7 +14,7 @@
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-16T01:54:52.571Z_
+_Generated: 2026-12-16T16:42:41.486Z_
 
 ### Hardware Engineer - Embedded
 
