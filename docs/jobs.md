@@ -10,26 +10,18 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (4)
+## Current Job Listings (3)
 
-_Generated: 2026-12-16T16:42:41.486Z_
+_Generated: 2026-12-17T12:23:40.356Z_
 
-### Hardware Engineer - Embedded
+### SAP ABAP Cloud Developer
 
-- **URL:** [https://careers-arobs.icims.com/jobs/3468/hardware-engineer---embedded/job](https://careers-arobs.icims.com/jobs/3468/hardware-engineer---embedded/job)
+- **URL:** [https://careers-arobs.icims.com/jobs/3528/sap-abap-cloud-developer/job](https://careers-arobs.icims.com/jobs/3528/sap-abap-cloud-developer/job)
 - **Work Mode:** on-site
 - **Location:** Timișoara
-- **Tags:** senior, it, embedded
-- **Status:** scraped
-
-### Embedded Engineer - Linux/RTOS
-
-- **URL:** [https://careers-arobs.icims.com/jobs/3417/embedded-engineer---linux-rtos/job](https://careers-arobs.icims.com/jobs/3417/embedded-engineer---linux-rtos/job)
-- **Work Mode:** on-site
-- **Location:** București
-- **Tags:** senior, it, embedded
+- **Tags:** mid, it, cloud, sap
 - **Status:** scraped
 
 ### ANALIST SERVICII CLIENT
