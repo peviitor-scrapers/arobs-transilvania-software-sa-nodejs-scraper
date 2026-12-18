@@ -10,18 +10,28 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (3)
+## Current Job Listings (5)
 
-_Generated: 2026-12-17T12:23:40.356Z_
+_Generated: 2026-12-18T11:59:29.904Z_
 
-### SAP ABAP Cloud Developer
+### INGINER DE SISTEM ÎN INFORMATICA
 
-- **URL:** [https://careers-arobs.icims.com/jobs/3528/sap-abap-cloud-developer/job](https://careers-arobs.icims.com/jobs/3528/sap-abap-cloud-developer/job)
-- **Work Mode:** on-site
-- **Location:** Timișoara
-- **Tags:** mid, it, cloud, sap
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473216](https://mediere.anofm.ro/app/module/mediere/job/3473216)
+- **Location:** CLUJ-NAPOCA
+- **Status:** scraped
+
+### INGINER DE SISTEM ÎN INFORMATICA
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473208](https://mediere.anofm.ro/app/module/mediere/job/3473208)
+- **Location:** CLUJ-NAPOCA
+- **Status:** scraped
+
+### PROGRAMATOR AJUTOR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473205](https://mediere.anofm.ro/app/module/mediere/job/3473205)
+- **Location:** CLUJ-NAPOCA
 - **Status:** scraped
 
 ### ANALIST SERVICII CLIENT
