@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-18T11:59:29.904Z_
+_Generated: 2026-12-19T11:30:45.681Z_
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
