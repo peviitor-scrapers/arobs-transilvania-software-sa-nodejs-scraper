@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (6)
 
-_Generated: 2026-12-22T13:30:10.777Z_
+_Generated: 2026-12-23T13:07:13.170Z_
 
 ### AGENT DE VÂNZARI
 
