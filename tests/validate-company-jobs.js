@@ -10,7 +10,10 @@
  *
  * Action flags:
  *   --dry-run   Show invalid jobs but do not delete
- *   --delete    Delete invalid jobs from SOLR after listing
+ *   --delete    Delete gone jobs from SOLR after listing
+ *
+ * Only HTTP 404/410 or an expired message on a loaded page counts as gone; see
+ * tests/helpers/check-verdict.js. Blocked or failed checks keep the job.
  *
  * Called nightly by .github/workflows/tests.yml and manually via
  * .github/workflows/job-deep-validate.yml (--content mode).
@@ -19,6 +22,7 @@ import companyConfig from "../scraper/config/company.js";
 import scraperConfig from "../scraper/config/scraper.js";
 import { querySOLR, deleteJobByUrl } from "../scraper/api.js";
 import { validateByHead, validateByContent, validateByBrowser } from "../scraper/job-validator.js";
+import { classifyCheck, logUnknown } from "./helpers/check-verdict.js";
 
 const CIF = companyConfig.id;
 const COMPANY = companyConfig.company;
@@ -62,15 +66,20 @@ async function main() {
   }
 
   const invalid = [];
+  const unknown = [];
   for (const job of result.docs) {
     const opts = timeout ? { timeout } : {};
     const check = await validate(job.url, opts);
-    console.log(`[${check.httpStatus}] ${check.status === "active" ? "OK" : check.status} - ${job.title}`);
-    if (check.status !== "active") invalid.push(job);
+    const { verdict, reason } = classifyCheck(check);
+    console.log(`[${check.httpStatus}] ${verdict === "active" ? "OK" : verdict} - ${job.title}`);
+    if (verdict === "gone") invalid.push(job);
+    if (verdict === "unknown") unknown.push({ job, reason });
   }
 
+  logUnknown(unknown);
+
   if (invalid.length === 0) {
-    console.log("\n✅ All jobs valid");
+    console.log(unknown.length > 0 ? "\nNo job is confirmed gone" : "\n✅ All jobs valid");
     return;
   }
 
@@ -98,7 +107,7 @@ async function main() {
   }
 }
 
-main().catch(err => {
+export const done = main().catch(err => {
   console.error("Fatal:", err.message);
   process.exit(1);
 });
