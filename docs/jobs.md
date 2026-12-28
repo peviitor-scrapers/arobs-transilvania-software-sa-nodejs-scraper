@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. MINERILOR, NR.63 |
 | Website | [https://www.arobs.com](https://www.arobs.com) |
 | Careers | [https://www.arobs.com/careers-at-arobs/](https://www.arobs.com/careers-at-arobs/) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
-## Current Job Listings (6)
+## Current Job Listings (5)
 
-_Generated: 2026-12-27T12:41:22.049Z_
+_Generated: 2026-12-28T15:37:17.589Z_
 
 ### AGENT DE VÂNZARI
 
@@ -25,12 +25,6 @@ _Generated: 2026-12-27T12:41:22.049Z_
 ### INGINER DE SISTEM ÎN INFORMATICA
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473216](https://mediere.anofm.ro/app/module/mediere/job/3473216)
-- **Location:** CLUJ-NAPOCA
-- **Status:** scraped
-
-### INGINER DE SISTEM ÎN INFORMATICA
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473208](https://mediere.anofm.ro/app/module/mediere/job/3473208)
 - **Location:** CLUJ-NAPOCA
 - **Status:** scraped
 
