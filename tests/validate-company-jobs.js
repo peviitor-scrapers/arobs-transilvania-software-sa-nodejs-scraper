@@ -48,6 +48,14 @@ function getValidator() {
   return validateByHead;
 }
 
+// Some sites answer HEAD with 404 for pages that are live, so a GET has to
+// confirm that a job is gone before it can be deleted.
+async function checkJob(validate, url, opts) {
+  const check = await validate(url, opts);
+  if (validate !== validateByHead || classifyCheck(check).verdict !== "gone") return check;
+  return validateByContent(url, opts);
+}
+
 async function main() {
   const dryRun = process.argv.includes("--dry-run");
   const doDelete = process.argv.includes("--delete");
@@ -69,7 +77,7 @@ async function main() {
   const unknown = [];
   for (const job of result.docs) {
     const opts = timeout ? { timeout } : {};
-    const check = await validate(job.url, opts);
+    const check = await checkJob(validate, job.url, opts);
     const { verdict, reason } = classifyCheck(check);
     console.log(`[${check.httpStatus}] ${verdict === "active" ? "OK" : verdict} - ${job.title}`);
     if (verdict === "gone") invalid.push(job);

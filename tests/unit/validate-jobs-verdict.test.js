@@ -39,7 +39,7 @@ const CASES = {
 async function runScript(flags, responses, prefix = PREFIX) {
   const docs = Object.keys(responses).map((name) => ({ title: name, url: prefix + name }));
   mockQuery.mockResolvedValue({ numFound: docs.length, docs });
-  mockFetch.mockImplementation((url) => responses[url.slice(prefix.length)]());
+  mockFetch.mockImplementation((url, options) => responses[url.slice(prefix.length)](options));
 
   const lines = [];
   const log = jest.spyOn(console, 'log').mockImplementation((line) => lines.push(line));
@@ -104,6 +104,15 @@ describe('validate-company-jobs.js', () => {
     expect(output).toContain('2 x HTTP 403');
     expect(output).toContain('1 x HTTP 429');
     expect(output).toContain('ENOTFOUND');
+  });
+
+  it('keeps a live job whose site answers HEAD with 404', async () => {
+    const { deleted } = await runScript(['--delete'], {
+      'head-404-get-200': ({ method }) => page(method === 'HEAD' ? 404 : 200)(),
+      'head-404-get-403': ({ method }) => page(method === 'HEAD' ? 404 : 403)(),
+      'head-404-get-404': page(404)
+    });
+    expect(deleted).toEqual(['head-404-get-404']);
   });
 
   it('--content --delete also removes a loaded page with an expired message', async () => {
